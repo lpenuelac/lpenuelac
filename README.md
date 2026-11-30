@@ -1,6 +1,6 @@
 # Hi there 👋 I'm Lorena Peñuela Cantor
 
-### Geospatial Data Engineer | GIS Professional | Data Engineer
+### Geospatial Data Engineer | GIS Professional
 
 I'm a Geospatial Data Engineer passionate about building scalable geospatial data platforms, cloud-native GIS solutions, and big data workflows.
 
